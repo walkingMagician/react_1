@@ -1,0 +1,117 @@
+.binary-converter 
+{
+  background-color: #c8c8c8;
+  padding: 20px;
+  border-top: 1px solid #323232;
+}
+
+.binary-converter h2 
+{
+  color: #323232;
+  text-align: center;
+}
+
+.binary-input 
+{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-group-binary 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group-binary label 
+{
+  font-weight: bold;
+  color: #323232;
+}
+
+.input-group-binary input 
+{
+  padding: 8px;
+  border: 2px solid #3d9e11;
+  border-radius: 5px;
+  font-size: 18px;
+  width: 300px;
+  text-align: center;
+}
+
+.input-group-binary input:focus 
+{
+  outline: none;
+}
+
+.binary-result 
+{
+  text-align: center;
+  font-size: 18px;
+}
+
+.binary-result.success 
+{
+  background-color: #c8c8c8;
+}
+
+.binary-result.error 
+{
+  background-color: #f8d7da;
+}
+
+.error-message 
+{
+  color: #cf293a;
+  font-weight: bold;
+}
+
+.conversion-result 
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.decimal-value, .binary-value 
+{
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 15px;
+}
+
+.decimal-value 
+{
+  color: #323232;
+}
+
+.binary-value 
+{
+  color: #323232;
+  letter-spacing: 2px;
+}
+
+.equals 
+{
+  font-size: 24px;
+  font-weight: bold;
+  color: #323232;
+}
+
+sub 
+{
+  font-size: 0.8em;
+  color: #a70f0f;
+}
+
+.binary-info 
+{
+  text-align: center;
+  color: #323232;
+  font-size: 14px;
+  margin-top: 10px;
+}

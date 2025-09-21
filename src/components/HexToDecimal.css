@@ -1,0 +1,165 @@
+.hex-to-decimal 
+{
+  background-color: #c8c8c8;
+  padding: 20px;
+  border-top: 1px solid #323232;
+}
+
+.hex-to-decimal h2 
+{
+  color: #323232;
+  text-align: center;
+}
+
+.hex-input 
+{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-group-hextodec 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group-hextodec label 
+{
+  font-weight: bold;
+  color:#323232;
+}
+
+.input-group-hextodec input 
+{
+  padding: 8px;
+  border: 2px solid #0b1ba7;
+  border-radius: 5px;
+  font-size: 18px;
+  width: 300px;
+  text-align: center;
+}
+
+.input-group-hextodec input:focus 
+{
+  outline: none;
+}
+
+.input-hint 
+{
+  margin-top: 5px;
+  font-size: 12px;
+  color: #323232;
+}
+
+.conversion-result 
+{
+  text-align: center;
+  font-size: 18px;
+}
+
+.conversion-result.success 
+{
+  background-color: #c8c8c8;
+}
+
+.conversion-result.error 
+{
+  background-color: #f8d7da;
+}
+
+.error-message 
+{
+  color: #cf293a;
+  font-weight: bold;
+}
+
+.result-content
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hex-display, .decimal-display 
+{
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 15px;
+}
+
+.hex-display 
+{
+  color: #323232;
+  letter-spacing: 2px;
+}
+
+.decimal-display 
+{
+  color: #323232;
+}
+
+.equals 
+{
+  font-size: 24px;
+  color: #323232;
+}
+
+sub 
+{
+  font-size: 0.8em;
+  color: #051cf1;
+}
+
+.conversion-info 
+{
+  text-align: center;
+  color: #323232;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.hex-table 
+{
+    padding: 15px;
+    text-align: center;
+}
+
+.hex-table h4 
+{
+  color: #323232;
+}
+
+.digit-grid 
+{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 10px));
+  gap: 8px;
+  justify-content: center;
+}
+
+.digit-row 
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background-color: #d8d8d8;
+  font-size: 14px;
+}
+
+.hex-digit 
+{
+  color: #323232;
+  font-weight: bold;
+}
+
+.dec-digit 
+{
+  color: #fc3939;
+  font-weight: bold;
+}

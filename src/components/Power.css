@@ -1,0 +1,66 @@
+.power 
+{
+  background-color: #c8c8c8;
+  padding: 20px;
+  border-top: 1px solid #323232;
+}
+
+.power h2 
+{
+  color: #323232;
+  text-align: center;
+}
+
+.power-inputs 
+{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-group-power 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group-power label 
+{
+  font-weight: bold;
+  color: #323232;
+}
+
+.input-group-power input 
+{
+  padding: 8px;
+  border: 2px solid #2cb8b8;
+  border-radius: 5px;
+  font-size: 18px;
+  width: 120px;
+  text-align: center;
+}
+
+.input-group-power input:focus 
+{
+  outline: none;
+}
+
+.power-result 
+{
+  text-align: center;
+  font-size: 18px;
+  padding: 10px;
+}
+
+.power-expression 
+{
+  background-color: #c8c8c8;
+  color: #323232;
+  font-weight: bold;
+  height: 35px;
+}
+
+
+

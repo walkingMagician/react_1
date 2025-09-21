@@ -1,0 +1,61 @@
+.binary-to-decimal 
+{
+  background-color: #c8c8c8;
+  padding: 20px;
+  border-top: 1px solid #323232;
+}
+
+.binary-to-decimal h2 
+{
+  color: #323232;
+  text-align: center;
+}
+
+.binary-input 
+{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-group-bintodec 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group-bintodec label 
+{
+  font-weight: bold;
+  color:#323232;
+}
+
+.input-group-bintodec input
+{
+  padding: 8px;
+  border: 2px solid #0b1ba7;
+  border-radius: 5px;
+  font-size: 18px;
+  width: 300px;
+  text-align: center;
+}
+
+.binary-display, .decimal-display 
+{
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 15px;
+}
+
+.binary-display 
+{
+  color: #323232;
+  letter-spacing: 2px;
+}
+
+.equals 
+{
+  font-size: 24px;
+  color: #323232;
+}

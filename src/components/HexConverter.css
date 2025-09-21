@@ -1,0 +1,136 @@
+.hex-converter 
+{
+  background-color: #c8c8c8;
+  padding: 20px;
+  border-top: 1px solid #323232;
+}
+
+.hex-converter h2 
+{
+  color: #323232;
+  text-align: center;
+}
+
+.hex-input 
+{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-group-hex 
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group-hex label 
+{
+  font-weight: bold;
+  color:#323232;
+}
+
+.input-group-hex input 
+{
+  padding: 8px;
+  border: 2px solid #0b1ba7;
+  border-radius: 5px;
+  font-size: 18px;
+  width: 300px;
+  text-align: center;
+}
+
+.input-group-hex input:focus 
+{
+  outline: none;
+}
+
+.hex-result 
+{
+  text-align: center;
+  font-size: 18px;
+}
+
+.hex-result.success 
+{
+  background-color: #c8c8c8;
+}
+
+.hex-result.error 
+{
+  background-color: #f8d7da;
+}
+
+.error-message 
+{
+  color: #cf293a;
+  font-weight: bold;
+}
+
+.conversion-result 
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.decimal-value, .hex-value 
+{
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 15px;
+}
+
+.decimal-value 
+{
+  color: #323232;
+}
+
+.hex-value 
+{
+  color: #323232;
+  letter-spacing: 2px;
+}
+
+
+.hex-info 
+{
+  text-align: center;
+  color: #323232;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+
+.digit-pairs 
+{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.digit-pair 
+{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 8px;
+  background-color: #d8d8d8;
+}
+
+.digit-pair span:first-child
+ {
+  color: #323232;
+  font-weight: bold;
+}
+
+.digit-pair span:last-child
+ {
+  color: #fc3939;
+  font-weight: bold;
+}
+
